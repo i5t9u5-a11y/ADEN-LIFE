@@ -1,0 +1,29 @@
+; Engine configuration file.
+; ADEN LIFE - Android 3D driving prototype
+
+config_version=5
+
+[application]
+
+config/name="ADEN LIFE"
+run/main_scene="res://scenes/main.tscn"
+config/version="0.1.0"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/handheld/orientation=0
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+environment/defaults/default_clear_color=Color(0.55, 0.72, 0.86, 1)
+
+[application/run]
+
+max_fps=60
